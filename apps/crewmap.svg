@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="CrewMap">
+  <defs>
+    <radialGradient id="luz" cx="15%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#d4af37" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#0b0b0b"/>
+  <rect width="1600" height="900" fill="url(#luz)"/>
+
+  <!-- teléfono con el mapa -->
+  <rect x="150" y="70" width="460" height="770" rx="56" fill="#121212" stroke="#2a2a2a" stroke-width="3"/>
+  <rect x="180" y="100" width="400" height="710" rx="34" fill="#151515"/>
+  <rect x="330" y="112" width="100" height="14" rx="7" fill="#262626"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="210" y="175" font-size="30" font-weight="600" fill="#f0ece4">Mapa de la obra</text>
+    <text x="210" y="208" font-size="20" fill="#8a8070">Hoy · 12 casas</text>
+    <rect x="200" y="230" width="360" height="430" rx="18" fill="#101010"/>
+    <rect x="200" y="230" width="360" height="430" rx="18" fill="url(#rejilla)"/>
+    <!-- camino -->
+    <path d="M200 445 H560" stroke="#262626" stroke-width="34"/>
+    <path d="M200 445 H560" stroke="#3a3a3a" stroke-width="2" stroke-dasharray="14 12"/>
+    <!-- casas: verde = nivelada, dorado = en proceso, gris = pendiente -->
+    <g font-size="22" font-weight="700" text-anchor="middle">
+      <rect x="222" y="262" width="66" height="60" rx="10" fill="#39a852"/><text x="255" y="300" fill="#0b0b0b">1</text>
+      <rect x="306" y="262" width="66" height="60" rx="10" fill="#39a852"/><text x="339" y="300" fill="#0b0b0b">2</text>
+      <rect x="390" y="262" width="66" height="60" rx="10" fill="#d4af37"/><text x="423" y="300" fill="#0b0b0b">3</text>
+      <rect x="474" y="262" width="66" height="60" rx="10" fill="#3a3a3a"/><text x="507" y="300" fill="#c8c0b0">4</text>
+      <rect x="222" y="345" width="66" height="60" rx="10" fill="#39a852"/><text x="255" y="383" fill="#0b0b0b">5</text>
+      <rect x="306" y="345" width="66" height="60" rx="10" fill="#d4af37"/><text x="339" y="383" fill="#0b0b0b">6</text>
+      <rect x="390" y="345" width="66" height="60" rx="10" fill="#3a3a3a"/><text x="423" y="383" fill="#c8c0b0">7</text>
+      <rect x="474" y="345" width="66" height="60" rx="10" fill="#3a3a3a"/><text x="507" y="383" fill="#c8c0b0">8</text>
+      <rect x="222" y="485" width="66" height="60" rx="10" fill="#39a852"/><text x="255" y="523" fill="#0b0b0b">9</text>
+      <rect x="306" y="485" width="66" height="60" rx="10" fill="#3a3a3a"/><text x="339" y="523" fill="#c8c0b0">10</text>
+      <rect x="390" y="485" width="66" height="60" rx="10" fill="#3a3a3a"/><text x="423" y="523" fill="#c8c0b0">11</text>
+      <rect x="474" y="485" width="66" height="60" rx="10" fill="#d4af37"/><text x="507" y="523" fill="#0b0b0b">12</text>
+    </g>
+    <rect x="222" y="572" width="150" height="66" rx="10" fill="none" stroke="#5a5a5a" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="297" y="613" font-size="20" fill="#c8c0b0" text-anchor="middle">Oficina</text>
+    <rect x="390" y="572" width="150" height="66" rx="10" fill="none" stroke="#5a5a5a" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="465" y="613" font-size="20" fill="#c8c0b0" text-anchor="middle">Shop</text>
+    <!-- marcador de la tarea -->
+    <path d="M423 272 C423 272 397 248 397 230 A26 26 0 0 1 449 230 C449 248 423 272 423 272Z" fill="#f0ece4" stroke="#0b0b0b" stroke-width="3"/>
+    <circle cx="423" cy="230" r="9" fill="#0b0b0b"/>
+    <!-- leyenda -->
+    <g font-size="19" fill="#c8c0b0">
+      <circle cx="218" cy="700" r="9" fill="#39a852"/><text x="234" y="707">Nivelada</text>
+      <circle cx="348" cy="700" r="9" fill="#d4af37"/><text x="364" y="707">En proceso</text>
+      <circle cx="218" cy="740" r="9" fill="#3a3a3a"/><text x="234" y="747">Pendiente</text>
+    </g>
+  </g>
+
+  <!-- horas -->
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="680" y="110" width="770" height="300" rx="24" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="720" y="172" font-size="32" font-weight="600" fill="#f0ece4">Horas · semana</text>
+    <rect x="1250" y="140" width="160" height="50" rx="25" fill="#39a852" fill-opacity=".18"/>
+    <text x="1330" y="173" font-size="22" font-weight="600" fill="#6fd08a" text-anchor="middle">● En el área</text>
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="26" fill="#c8c0b0">
+      <text x="720" y="235">Lun</text><text x="1410" y="235" text-anchor="end">8.25</text>
+      <text x="720" y="280">Mar</text><text x="1410" y="280" text-anchor="end">8.75</text>
+      <text x="720" y="325">Mié</text><text x="1410" y="325" text-anchor="end">8.00</text>
+    </g>
+    <rect x="830" y="222" width="460" height="14" rx="7" fill="#2a2a2a"/><rect x="830" y="222" width="410" height="14" rx="7" fill="#d4af37"/>
+    <rect x="830" y="267" width="460" height="14" rx="7" fill="#2a2a2a"/><rect x="830" y="267" width="435" height="14" rx="7" fill="#d4af37"/>
+    <rect x="830" y="312" width="460" height="14" rx="7" fill="#2a2a2a"/><rect x="830" y="312" width="398" height="14" rx="7" fill="#d4af37"/>
+    <text x="720" y="380" font-size="22" fill="#8a8070">Break descontado · timesheet de 2 semanas en PDF</text>
+  </g>
+
+  <!-- tarea del día -->
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="680" y="450" width="770" height="200" rx="24" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="720" y="510" font-size="22" fill="#8a8070">Tarea de hoy · 8:00</text>
+    <text x="720" y="555" font-size="32" font-weight="600" fill="#f0ece4">Nivelar la casa 3</text>
+    <text x="720" y="600" font-size="22" fill="#c8c0b0">📍 Ver en el mapa   ·   📷 Foto de prueba</text>
+    <rect x="1250" y="525" width="160" height="56" rx="28" fill="#d4af37"/>
+    <text x="1330" y="561" font-size="24" font-weight="700" fill="#0b0b0b" text-anchor="middle">Hecha ✓</text>
+  </g>
+
+  <!-- botones Start / Stop -->
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="680" y="690" width="370" height="110" rx="26" fill="#39a852"/>
+    <text x="865" y="760" font-size="40" fill="#0b0b0b">Start</text>
+    <rect x="1080" y="690" width="370" height="110" rx="26" fill="#1c1c1c" stroke="#3a3a3a" stroke-width="2"/>
+    <text x="1265" y="760" font-size="40" fill="#f0ece4">Stop</text>
+  </g>
+</svg>

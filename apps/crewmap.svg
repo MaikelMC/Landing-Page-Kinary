@@ -16,14 +16,14 @@
   <rect x="180" y="100" width="400" height="710" rx="34" fill="#151515"/>
   <rect x="330" y="112" width="100" height="14" rx="7" fill="#262626"/>
   <g font-family="Inter, Helvetica, Arial, sans-serif">
-    <text x="210" y="175" font-size="30" font-weight="600" fill="#f0ece4">Mapa de la obra</text>
-    <text x="210" y="208" font-size="20" fill="#8a8070">Hoy · 12 casas</text>
+    <text x="210" y="175" font-size="30" font-weight="600" fill="#f0ece4">Mapa del yard</text>
+    <text x="210" y="208" font-size="20" fill="#8a8070">Hoy · 12 zonas</text>
     <rect x="200" y="230" width="360" height="430" rx="18" fill="#101010"/>
     <rect x="200" y="230" width="360" height="430" rx="18" fill="url(#rejilla)"/>
     <!-- camino -->
     <path d="M200 445 H560" stroke="#262626" stroke-width="34"/>
     <path d="M200 445 H560" stroke="#3a3a3a" stroke-width="2" stroke-dasharray="14 12"/>
-    <!-- casas: verde = nivelada, dorado = en proceso, gris = pendiente -->
+    <!-- zonas: verde = terminada, dorado = en proceso, gris = pendiente -->
     <g font-size="22" font-weight="700" text-anchor="middle">
       <rect x="222" y="262" width="66" height="60" rx="10" fill="#39a852"/><text x="255" y="300" fill="#0b0b0b">1</text>
       <rect x="306" y="262" width="66" height="60" rx="10" fill="#39a852"/><text x="339" y="300" fill="#0b0b0b">2</text>
@@ -47,7 +47,7 @@
     <circle cx="423" cy="230" r="9" fill="#0b0b0b"/>
     <!-- leyenda -->
     <g font-size="19" fill="#c8c0b0">
-      <circle cx="218" cy="700" r="9" fill="#39a852"/><text x="234" y="707">Nivelada</text>
+      <circle cx="218" cy="700" r="9" fill="#39a852"/><text x="234" y="707">Terminada</text>
       <circle cx="348" cy="700" r="9" fill="#d4af37"/><text x="364" y="707">En proceso</text>
       <circle cx="218" cy="740" r="9" fill="#3a3a3a"/><text x="234" y="747">Pendiente</text>
     </g>
@@ -74,7 +74,7 @@
   <g font-family="Inter, Helvetica, Arial, sans-serif">
     <rect x="680" y="450" width="770" height="200" rx="24" fill="#141414" stroke="#2a2a2a" stroke-width="2"/>
     <text x="720" y="510" font-size="22" fill="#8a8070">Tarea de hoy · 8:00</text>
-    <text x="720" y="555" font-size="32" font-weight="600" fill="#f0ece4">Nivelar la casa 3</text>
+    <text x="720" y="555" font-size="32" font-weight="600" fill="#f0ece4">Revisar la zona 3</text>
     <text x="720" y="600" font-size="22" fill="#c8c0b0">📍 Ver en el mapa   ·   📷 Foto de prueba</text>
     <rect x="1250" y="525" width="160" height="56" rx="28" fill="#d4af37"/>
     <text x="1330" y="561" font-size="24" font-weight="700" fill="#0b0b0b" text-anchor="middle">Hecha ✓</text>
